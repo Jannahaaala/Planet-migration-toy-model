@@ -4,11 +4,6 @@ A small Python model of two giant planets migrating inwards in a gas disk, built
 pair of planets can become locked in a mean-motion resonance. It is a self-study project connected
 to the question behind the Grand Tack scenario (Masset & Snellgrove 2001; Griveaud et al. 2024).
 
-## AI assistance (please read)
-The code in this repository was written with the help of an AI assistant (Claude, by Anthropic).
-I ran it, tested the experiments below, and wrote the notes in the "My observations" section myself.
-<!-- Edit this paragraph so it describes exactly what YOU did. Keep it honest. -->
-
 ## What the model does
 - Planar (2D) system: a fixed star (mass 1) and two planets with Jupiter-like and Saturn-like masses.
 - Planet-planet gravity is integrated directly (`scipy.integrate.solve_ivp`, DOP853).
